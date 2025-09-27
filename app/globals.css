@@ -1,0 +1,141 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Finance Theme - Professional Wall Street meets Crypto */
+:root {
+  --color-bg: #0a1628;
+  --color-fg: #f8fafc;
+  --color-accent: #ffd700;
+  --color-surface: #1e293b;
+  --color-border: #334155;
+  --color-muted: #64748b;
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+}
+
+/* CELO Theme */
+[data-theme="celo"] {
+  --color-bg: #000000;
+  --color-fg: #ffffff;
+  --color-accent: #fbcc5c;
+  --color-surface: #1a1a1a;
+  --color-border: #333333;
+  --color-muted: #666666;
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+}
+
+/* SOLANA Theme */
+[data-theme="solana"] {
+  --color-bg: #1a0d2e;
+  --color-fg: #ffffff;
+  --color-accent: #9945ff;
+  --color-surface: #2d1b4e;
+  --color-border: #4c2a85;
+  --color-muted: #8b5fbf;
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+}
+
+/* BASE Theme */
+[data-theme="base"] {
+  --color-bg: #0052ff;
+  --color-fg: #ffffff;
+  --color-accent: #0052ff;
+  --color-surface: #1e40af;
+  --color-border: #3b82f6;
+  --color-muted: #93c5fd;
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+}
+
+/* COINBASE Theme */
+[data-theme="coinbase"] {
+  --color-bg: #0d1421;
+  --color-fg: #ffffff;
+  --color-accent: #0052ff;
+  --color-surface: #1e293b;
+  --color-border: #334155;
+  --color-muted: #64748b;
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-bg text-fg font-sans antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply text-fg font-semibold;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-surface bg-opacity-80 backdrop-blur-sm border border-border rounded-lg;
+  }
+
+  .btn-primary {
+    @apply bg-accent text-bg px-6 py-3 rounded-lg font-medium hover:bg-opacity-90 transition-all duration-200 shadow-lg hover:shadow-xl;
+  }
+
+  .btn-secondary {
+    @apply bg-surface text-fg border border-border px-6 py-3 rounded-lg font-medium hover:bg-opacity-80 transition-all duration-200;
+  }
+
+  .input-field {
+    @apply bg-surface border border-border rounded-lg px-4 py-3 text-fg placeholder-muted focus:border-accent focus:outline-none transition-colors duration-200;
+  }
+
+  .metric-card {
+    @apply glass-card p-6 hover:bg-opacity-90 transition-all duration-200;
+  }
+
+  .property-card {
+    @apply glass-card overflow-hidden hover:shadow-card transition-all duration-300 hover:scale-105;
+  }
+
+  .lottery-badge {
+    @apply bg-accent text-bg px-3 py-1 rounded-full text-sm font-medium;
+  }
+
+  .status-badge {
+    @apply px-3 py-1 rounded-full text-sm font-medium;
+  }
+
+  .status-active {
+    @apply bg-success bg-opacity-20 text-success border border-success border-opacity-30;
+  }
+
+  .status-pending {
+    @apply bg-warning bg-opacity-20 text-warning border border-warning border-opacity-30;
+  }
+
+  .status-ended {
+    @apply bg-muted bg-opacity-20 text-muted border border-muted border-opacity-30;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-accent to-yellow-400 bg-clip-text text-transparent;
+  }
+
+  .border-gradient {
+    background: linear-gradient(var(--color-surface), var(--color-surface)) padding-box,
+                linear-gradient(45deg, var(--color-accent), #f59e0b) border-box;
+    border: 2px solid transparent;
+  }
+}
