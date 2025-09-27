@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "Fractional Futures",
+    "subtitle": "Built with Zara",
+    "description": "Fractional Futures is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://2bcace8bc2474ae7b2a6e60bac4f6227-lsvh.vercel.app",
+    "splashImageUrl": "https://2bcace8bc2474ae7b2a6e60bac4f6227-lsvh.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://2bcace8bc2474ae7b2a6e60bac4f6227-lsvh.vercel.app/image.png",
+    "tagline": "Fractional Futures",
+    "screenshotUrls": [
+      "https://2bcace8bc2474ae7b2a6e60bac4f6227-lsvh.vercel.app/screenshot.png",
+      "https://2bcace8bc2474ae7b2a6e60bac4f6227-lsvh.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://2bcace8bc2474ae7b2a6e60bac4f6227-lsvh.vercel.app/api/webhook"
+  }
+}

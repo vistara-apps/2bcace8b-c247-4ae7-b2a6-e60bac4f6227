@@ -1,0 +1,14 @@
+{
+  "name": "Fractional Futures",
+  "description": "Fractional Futures is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://2bcace8b-c247-4ae7-b2a6-e60bac4f6227.vercel.app",
+  "properties": {
+    "app": {
+      "name": "Fractional Futures",
+      "description": "Fractional Futures is a Base Mini App built with Zara.",
+      "url": "https://2bcace8b-c247-4ae7-b2a6-e60bac4f6227.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}
